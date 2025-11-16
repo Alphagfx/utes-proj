@@ -8,8 +8,8 @@ and code and tests written in Java.
 
 ## Project setup
 1. Install git (https://git-scm.com/)
-2. Clone this project
-3. Install Java Development Kit (JDK) 17
+2. Clone this project using `git clone`
+3. Install Java Development Kit (JDK) 17 (https://adoptium.net/temurin/releases/?variant=openjdk17)
 4. Build project using gradle `gradlew build`
 5. Install Intellij Idea Community Edition (https://www.jetbrains.com/idea/download/)
 6. Import project in Intellij
